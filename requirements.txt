@@ -1,0 +1,5 @@
+fastapi
+pydantic[standard]
+uvicorn
+starlette
+sqlalchemy
