@@ -69,7 +69,6 @@ class CreateProduct(BaseModel):
     title: str
     description: str
     price: float
-    status: bool
 
 
 @app.post("/createProduct")
